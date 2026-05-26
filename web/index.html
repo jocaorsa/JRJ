@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acompañamiento Digital - Portal de Control Parental</title>
+    <meta name="description" content="Portal de Control Parental del Colegio Juan Ramón Jiménez. Guías visuales paso a paso para configurar controles parentales en Windows, Android, iOS, macOS y Chromebook.">
+    <link rel="icon" type="image/png" href="logo.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos de alta calidad -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo decorativo con luces dinámicas -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <header class="app-header">
+        <div class="header-container">
+            <div class="logo" id="header-logo-area" style="display: flex; align-items: center; gap: 12px; cursor: pointer;" title="Volver al Inicio">
+                <img src="logo.png" alt="Logo" class="brand-logo" onload="document.getElementById('fallback-logo').style.display='none';" onerror="this.style.display='none';" style="height: 64px; max-width: 220px; object-fit: contain; display: block;">
+                <i class="fa-solid fa-shield-halved brand-icon" id="fallback-logo"></i>
+                <div class="logo-text">
+                    <h1>Portal Familia</h1>
+                    <span>Coop. de Enseñanza Juan Ramón Jiménez</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn active" data-tab="guides"><i class="fa-solid fa-compass"></i> Guías Visuales</button>
+                <button class="nav-btn" data-tab="wizard"><i class="fa-solid fa-wand-magic-sparkles"></i> Asistente Rápido</button>
+                <button class="nav-btn" data-tab="pact"><i class="fa-solid fa-file-signature"></i> Pacto Digital</button>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" title="Cambiar Tema">
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-content">
+        <!-- SECCIÓN 1: GUÍAS VISUALES INTERACTIVAS -->
+        <section id="tab-guides" class="tab-pane active">
+            <div class="section-intro">
+                <h2>Guías Visuales de Configuración para el Control Parental</h2>
+                <p>Seleccione el dispositivo que utiliza su hijo/a para acceder a un simulador interactivo paso a paso.</p>
+            </div>
+
+            <!-- Ayudante de identificación de Sistema Operativo (OS Helper) -->
+            <div class="os-helper-box no-print" style="margin-bottom: 30px;">
+                <button class="os-helper-toggle-btn" id="os-helper-btn">
+                    <i class="fa-solid fa-circle-question"></i> ¿No está seguro de qué sistema operativo usa su dispositivo? <strong>Haga clic aquí para saberlo</strong>
+                    <i class="fa-solid fa-chevron-down toggle-icon" style="margin-left: auto; transition: transform 0.3s ease;"></i>
+                </button>
+                <div class="os-helper-content hidden" id="os-helper-content">
+                    <div class="os-helper-grid">
+                        <div class="os-helper-col">
+                            <h4><i class="fa-solid fa-laptop"></i> En Ordenadores (Windows)</h4>
+                            <div class="os-check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span><strong>Windows 11:</strong> Si los iconos de su barra inferior están <strong>centrados</strong> en el medio de la pantalla y el botón de inicio es de color azul.</span>
+                            </div>
+                            <div class="os-check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span><strong>Windows 10:</strong> Si los iconos de su barra inferior están alineados a la <strong>izquierda</strong> de la pantalla y el botón de inicio es un cuadrado blanco plano.</span>
+                            </div>
+                            <div class="os-check-route">
+                                <i class="fa-solid fa-magnifying-glass"></i> O escriba <strong>"Acerca de tu PC"</strong> en la barra de búsqueda inferior de Windows para ver la edición.
+                            </div>
+                        </div>
+                        <div class="os-helper-col">
+                            <h4><i class="fa-solid fa-mobile-screen-button"></i> En Móviles y Tabletas</h4>
+                            <div class="os-check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span><strong>Android:</strong> Si su dispositivo es de marcas como Samsung, Xiaomi, Redmi, Oppo, Realme, Motorola o Huawei. Utiliza la tienda de aplicaciones <strong>Google Play Store</strong>.</span>
+                            </div>
+                            <div class="os-check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span><strong>iOS (iPhone / iPad):</strong> Si su dispositivo es de la marca <strong>Apple</strong> (cuenta con el logotipo de la manzana mordida en la parte trasera). Utiliza la tienda <strong>App Store</strong>.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Selección de Dispositivo -->
+            <div class="guides-grid" id="guides-selection-grid">
+                <div class="guide-card" data-guide="win10">
+                    <div class="card-icon"><i class="fa-brands fa-windows"></i></div>
+                    <h3>Windows 10</h3>
+                    <p>Configuración de cuentas familiares, límites de tiempo de pantalla y control en Edge.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="win11">
+                    <div class="card-icon"><i class="fa-brands fa-windows text-blue"></i></div>
+                    <h3>Windows 11</h3>
+                    <p>Integración moderna con Family Safety y widgets intuitivos de tiempo de uso.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="android">
+                    <div class="card-icon"><i class="fa-brands fa-android"></i></div>
+                    <h3>Android</h3>
+                    <p>Administración completa de Google Family Link, localización y filtros de apps.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="ios">
+                    <div class="card-icon"><i class="fa-brands fa-apple"></i></div>
+                    <h3>iPhone / iPad</h3>
+                    <p>Restricciones de Tiempo de Uso (Screen Time) nativas y control de descargas.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="macos">
+                    <div class="card-icon"><i class="fa-brands fa-apple"></i></div>
+                    <h3>macOS (Apple Mac)</h3>
+                    <p>Configuración y seguridad de 'Tiempo de Uso' nativa en portátiles y sobremesas Mac.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="chromebook">
+                    <div class="card-icon"><i class="fa-brands fa-chrome"></i></div>
+                    <h3>Chromebook</h3>
+                    <p>Supervisión con Google Family Link en Chromebooks y dispositivos Chrome OS de uso escolar.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="guide-card" data-guide="tips">
+                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Mediación y Salud</h3>
+                    <p>Hábitos de higiene postural, ciberseguridad práctica y pacto educativo familiar.</p>
+                    <span class="card-action">Iniciar Guía <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <!-- Interfaz del Simulador (Inicialmente oculto) -->
+            <div class="simulator-container hidden" id="simulator-view">
+                <button class="back-btn" id="simulator-close-btn"><i class="fa-solid fa-arrow-left"></i> Volver al listado</button>
+                
+                <div class="simulator-layout">
+                    <!-- Columna Izquierda: Instrucciones -->
+                    <div class="simulator-sidebar">
+                        <div class="simulator-header">
+                            <span class="simulator-tag" id="sim-guide-tag">Windows 10</span>
+                            <h3 id="sim-step-title">Paso 1: Crear Cuenta Infantil</h3>
+                        </div>
+                        <div class="simulator-progress-bar">
+                            <div class="progress-fill" id="sim-progress-fill" style="width: 20%;"></div>
+                        </div>
+                        <div class="simulator-instruction-body">
+                            <p id="sim-step-desc">Inicie sesión como administrador y acceda a Cuentas en Configuración.</p>
+                        </div>
+                        <div class="simulator-controls">
+                            <button class="control-btn" id="sim-prev-btn" disabled><i class="fa-solid fa-chevron-left"></i> Anterior</button>
+                            <button class="control-btn btn-primary" id="sim-next-btn">Siguiente <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Mockup Interactivo -->
+                    <div class="simulator-display">
+                        <div class="device-frame" id="sim-device-container">
+                            <!-- Aquí se inyecta dinámicamente el mockup del dispositivo -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: ASISTENTE RÁPIDO DE CONFIGURACIÓN -->
+        <section id="tab-wizard" class="tab-pane">
+            <div class="section-intro">
+                <h2>Asistente de Configuración Inteligente</h2>
+                <p>Responda 3 breves preguntas para generar un listado de tareas interactivo y adaptado para su hogar.</p>
+            </div>
+
+            <!-- Formulario del Asistente -->
+            <div class="wizard-box" id="wizard-flow-box">
+                <div class="wizard-steps-indicator">
+                    <div class="indicator-dot active" data-step="1">1</div>
+                    <div class="indicator-line"></div>
+                    <div class="indicator-dot" data-step="2">2</div>
+                    <div class="indicator-line"></div>
+                    <div class="indicator-dot" data-step="3">3</div>
+                </div>
+
+                <div class="wizard-card-step active" id="wizard-step-1">
+                    <h3>¿Qué tecnología utiliza principalmente su hijo/a?</h3>
+                    <p class="step-sub">Puede seleccionar varias opciones si dispone de múltiples equipos.</p>
+                    <div class="options-grid">
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-device" value="windows" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-brands fa-windows option-icon"></i>
+                                <span>Ordenador Windows</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-device" value="android" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-brands fa-android option-icon"></i>
+                                <span>Móvil/Tablet Android</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-device" value="ios" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-brands fa-apple option-icon"></i>
+                                <span>iPhone o iPad</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-device" value="macos" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-brands fa-apple option-icon"></i>
+                                <span>Ordenador Mac (macOS)</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-device" value="chromebook" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-brands fa-chrome option-icon"></i>
+                                <span>Chromebook</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="wizard-footer">
+                        <div></div>
+                        <button class="wizard-btn btn-primary" onclick="app.wizardNext(1)">Continuar <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="wizard-card-step" id="wizard-step-2">
+                    <h3>¿Cuál es la edad de su hijo/a?</h3>
+                    <p class="step-sub">Las recomendaciones cambian según el desarrollo del menor.</p>
+                    <div class="options-grid">
+                        <label class="wizard-option-card">
+                            <input type="radio" name="wiz-age" value="under10" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-solid fa-child option-icon"></i>
+                                <span>Menos de 10 años</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="radio" name="wiz-age" value="primary5" class="hidden-check" checked>
+                            <div class="option-content">
+                                <i class="fa-solid fa-graduation-cap option-icon"></i>
+                                <span>10 - 11 años (5º Primaria)</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="radio" name="wiz-age" value="teen" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-solid fa-user-graduate option-icon"></i>
+                                <span>12 o más años (Secundaria)</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="wizard-footer">
+                        <button class="wizard-btn btn-sec" onclick="app.wizardPrev(2)"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
+                        <button class="wizard-btn btn-primary" onclick="app.wizardNext(2)">Continuar <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="wizard-card-step" id="wizard-step-3">
+                    <h3>¿Qué riesgos le preocupan más en este momento?</h3>
+                    <p class="step-sub">Priorizaremos las tareas asociadas a sus preocupaciones.</p>
+                    <div class="options-grid">
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-concern" value="time" class="hidden-check" checked>
+                            <div class="option-content">
+                                <i class="fa-solid fa-clock option-icon"></i>
+                                <span>Tiempo excesivo de pantalla</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-concern" value="content" class="hidden-check" checked>
+                            <div class="option-content">
+                                <i class="fa-solid fa-eye-slash option-icon"></i>
+                                <span>Contenidos explícitos o adultos</span>
+                            </div>
+                        </label>
+                        <label class="wizard-option-card">
+                            <input type="checkbox" name="wiz-concern" value="gaming" class="hidden-check">
+                            <div class="option-content">
+                                <i class="fa-solid fa-gamepad option-icon"></i>
+                                <span>Compras o descargas no aprobadas</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="wizard-footer">
+                        <button class="wizard-btn btn-sec" onclick="app.wizardPrev(3)"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
+                        <button class="wizard-btn btn-primary" onclick="app.wizardGenerate()"><i class="fa-solid fa-circle-check"></i> Generar Mi Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel de Resultados del Plan de Acción (Inicialmente oculto) -->
+            <div class="action-plan-container hidden" id="action-plan-view">
+                <div class="action-plan-header">
+                    <div class="plan-header-title">
+                        <h3><i class="fa-solid fa-list-check"></i> Su Plan de Acción Personalizado</h3>
+                        <p>Marque las casillas a medida que implementa las medidas en los dispositivos.</p>
+                    </div>
+                    <div class="plan-progress">
+                        <span id="plan-progress-text">Progreso: 0%</span>
+                        <div class="plan-progress-bar">
+                            <div class="progress-fill" id="plan-progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checklist-grid" id="action-checklist-grid">
+                    <!-- Inyección dinámica de tarjetas de checklist -->
+                </div>
+
+                <div class="action-plan-buttons">
+                    <button class="action-plan-btn btn-sec" id="action-plan-restart-btn"><i class="fa-solid fa-rotate-left"></i> Reiniciar Asistente</button>
+                    <button class="action-plan-btn btn-sec" onclick="app.downloadPlan()"><i class="fa-solid fa-download"></i> Descargar Plan</button>
+                    <button class="action-plan-btn btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Imprimir Checklist</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: PACTO DIGITAL FAMILIAR -->
+        <section id="tab-pact" class="tab-pane">
+            <div class="section-intro">
+                <h2>Pacto Familiar de Uso Saludable</h2>
+                <p>Consensúe y firme digitalmente con su hijo/a las reglas de uso seguro en el hogar. Un compromiso mutuo ayuda a educar con criterio.</p>
+            </div>
+
+            <div class="pact-workspace">
+                <!-- Columna Izquierda: Configuración del Pacto -->
+                <div class="pact-form-panel no-print">
+                    <h3>Personalizar el Acuerdo</h3>
+                    <div class="input-group">
+                        <label for="pact-child-name">Nombre de su hijo/a</label>
+                        <input type="text" id="pact-child-name" placeholder="Ej. Carlos" value="Carlos">
+                    </div>
+                    <div class="input-group">
+                        <label for="pact-parent-name">Nombre del Padre, Madre o Tutor</label>
+                        <input type="text" id="pact-parent-name" placeholder="Ej. María" value="María">
+                    </div>
+
+                    <h3>Seleccione las Cláusulas del Pacto</h3>
+                    <p class="form-sub">Active o desactive las reglas haciendo clic sobre ellas.</p>
+                    <div class="pact-clauses-selector" id="pact-clauses-grid">
+                        <!-- Inyección dinámica de cláusulas activables -->
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Vista Previa del Certificado/Pacto -->
+                <div class="pact-preview-panel">
+                    <div class="pact-certificate" id="pact-certificate-print">
+                        <div class="cert-border-outer">
+                            <div class="cert-border-inner">
+                                <div class="cert-header" style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+                                    <img src="logo.png" alt="Logo" class="cert-logo" onload="document.getElementById('fallback-cert-icon').style.display='none';" onerror="this.style.display='none';" style="height: 50px; max-width: 180px; object-fit: contain; display: block; margin: 0 auto 6px auto;">
+                                    <i class="fa-solid fa-handshake cert-icon" id="fallback-cert-icon"></i>
+                                    <h3>PACTO DIGITAL DE MUTUO COMPROMISO</h3>
+                                    <span class="cert-school">Coop. de Enseñanza Juan Ramón Jiménez · Curso 2024-2025</span>
+                                </div>
+                                <div class="cert-body">
+                                    <p class="cert-intro">Nosotros, <strong id="pact-preview-parent">María</strong> y <strong id="pact-preview-child">Carlos</strong>, firmamos con absoluta confianza este pacto para aprender a utilizar la tecnología con responsabilidad, equilibrio y respeto.</p>
+                                    
+                                    <div class="cert-divider"></div>
+                                    
+                                    <h4>NUESTROS COMPROMISOS ACORDADOS:</h4>
+                                    <ul class="cert-clauses-list" id="pact-preview-clauses-list">
+                                        <!-- Inyección dinámica de las cláusulas seleccionadas -->
+                                    </ul>
+                                    
+                                    <div class="cert-divider"></div>
+                                    
+                                    <p class="cert-outro">Prometemos hablar con total libertad ante cualquier duda, incomodidad o error en la red. Este compromiso nos protege y ayuda a convivir de forma sana.</p>
+                                </div>
+                                
+                                <div class="cert-signatures">
+                                    <div class="signature-block">
+                                        <div class="canvas-wrap no-print">
+                                            <canvas id="canvas-parent" width="220" height="90"></canvas>
+                                            <button class="clear-canvas-btn" onclick="app.clearCanvas('parent')"><i class="fa-solid fa-eraser"></i> Borrar</button>
+                                        </div>
+                                        <div class="signature-line"></div>
+                                        <span>Firma de María (Tutor/a)</span>
+                                    </div>
+                                    <div class="signature-block">
+                                        <div class="canvas-wrap no-print">
+                                            <canvas id="canvas-child" width="220" height="90"></canvas>
+                                            <button class="clear-canvas-btn" onclick="app.clearCanvas('child')"><i class="fa-solid fa-eraser"></i> Borrar</button>
+                                        </div>
+                                        <div class="signature-line"></div>
+                                        <span>Firma de Carlos (Alumno/a)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pact-actions no-print">
+                        <button class="pact-btn btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Imprimir Pacto Familiar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer no-print">
+        <p>© 2026 Coop. de Enseñanza Juan Ramón Jiménez · Control Parental y Mediación Educativa Familiar</p>
+        <p class="footer-note">Optimizado para Microsoft Word, PDF y visualización táctil interactiva.</p>
+    </footer>
+
+    <!-- Lógica principal de la aplicación -->
+    <script src="app.js"></script>
+</body>
+</html>

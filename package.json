@@ -1,0 +1,19 @@
+{
+  "name": "parental-control-guides",
+  "version": "1.0.0",
+  "description": "Generador modular de guías de control parental en formato Word (.docx)",
+  "main": "generar_guias.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate": "node generar_guias.js"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Colegio de Primaria",
+  "license": "MIT"
+}
